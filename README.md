@@ -63,5 +63,16 @@ Antigravity IDE ──hooks.json──▶ node ./scripts/hook-bridge.mjs ──�
 
 ## Credits and licensing
 
-* Code architecture and Antigravity hook bridge pattern derived from MIT-licensed Antigravity Pet ([LICENSE](LICENSE)).
-* Chibi idle and run sprites come from the HoloCure Wiki; full-body sprites come from Idol Showdown on Mizuumi Wiki; additional animated chibi emotes come from 7TV. All character rights belong to Cover Corp and their respective pixel artists and fangame creators.
+* **Base architecture and hook pattern.** Derived from MIT-licensed Antigravity Pet ([LICENSE](LICENSE)).
+* **Idol Showdown (Besto Game Team).** Base standing sprite (`assets/suisei-sprite.png` / `is_idle.png`, submitted from [Pixiv #107966184](https://www.pixiv.net/en/artworks/107966184)), 21 full-body combat and stage poses (`is_*`), and `chibi_plush.png`, sourced via [Mizuumi Wiki](https://wiki.gbl.gg/w/Idol_Showdown/Hoshimachi_Suisei).
+* **HoloCure (Kay Yu and team).** Six animated chibi idle and run loops across Default, Outfit 1, and Outfit 2 (`chibi_default_*`, `chibi_o1_*`, `chibi_o2_*`), sourced via [HoloCure Wiki](https://holocure.fandom.com/wiki/Hoshimachi_Suisei).
+* **7TV community emotes.** Eight animated chibi reaction GIFs fetched from 7TV:
+  * [SuiDance](https://7tv.app/emotes/01G6RF2DGR000C5DHX3RQKTM1C) (`chibi_dance.gif`), uploaded by `induratize`
+  * [suiPls](https://7tv.app/emotes/01M4YWWAZYY2EREHRZKQF14359) (`chibi_pls.gif`), uploaded by `HardTlmes`
+  * [SuiBounce](https://7tv.app/emotes/01FSG4A15R0001Z3WXBKV36FK5) (`chibi_bounce.gif`), uploaded by `bac0n`
+  * [suiChop](https://7tv.app/emotes/01GZGNBRQR000AV6PHYMKWYX43) (`chibi_chop.gif`), uploaded by `fapfapnaprepeat_`
+  * [suiJAM](https://7tv.app/emotes/01GGQ572WG0009T7VBR63NKMDJ) (`chibi_jam.gif`), uploaded by `azamachi`
+  * [SuiVibe](https://7tv.app/emotes/01GYV2T4Q0000EW6AGPE8ZJ61P) (`chibi_vibe.gif`), uploaded by `gomi_____________________`
+  * [suiWavyYay](https://7tv.app/emotes/01G4H7VRB0000487MWX9F941DQ) (`chibi_yay.gif`), uploaded by `Reynith`
+  * [suiseiPat](https://7tv.app/emotes/01FJGFGHKG0005ZW4QCZF2KH4M) (`chibi_pat.gif`), uploaded by `VulpesHD`
+* **Rights.** Hoshimachi Suisei is copyright Cover Corp (Hololive Production). All fan sprites and emotes belong to their respective artists and fangame creators, and are bundled here strictly for non-commercial personal use.
