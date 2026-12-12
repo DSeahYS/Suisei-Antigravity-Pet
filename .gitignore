@@ -1,0 +1,10 @@
+# Compiled desktop executable (built locally via build.ps1)
+app/*.exe
+app/*.pdb
+
+# Optional temporary input for custom sprite import
+assets/custom-source.png
+
+# Local runtime artifacts
+*.log
+*.tmp

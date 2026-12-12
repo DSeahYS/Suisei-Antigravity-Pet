@@ -1,0 +1,668 @@
+{
+    "clips":  [
+                  {
+                      "id":  "is_idle",
+                      "style":  "full",
+                      "moods":  [
+                                    "idle"
+                                ],
+                      "emotions":  [
+                                       "calm",
+                                       "curious"
+                                   ],
+                      "type":  "frames",
+                      "files":  [
+                                    "is_idle.png"
+                                ],
+                      "frameMs":  500,
+                      "targetHeight":  135
+                  },
+                  {
+                      "id":  "is_wink",
+                      "style":  "full",
+                      "moods":  [
+                                    "idle",
+                                    "ready",
+                                    "needs_input"
+                                ],
+                      "emotions":  [
+                                       "curious",
+                                       "pleading",
+                                       "celebrate"
+                                   ],
+                      "type":  "frames",
+                      "files":  [
+                                    "is_wink.png"
+                                ],
+                      "frameMs":  500,
+                      "targetHeight":  135
+                  },
+                  {
+                      "id":  "is_sing_calm",
+                      "style":  "full",
+                      "moods":  [
+                                    "idle",
+                                    "background"
+                                ],
+                      "emotions":  [
+                                       "reading",
+                                       "thinking",
+                                       "calm"
+                                   ],
+                      "type":  "frames",
+                      "files":  [
+                                    "is_sing_calm.png"
+                                ],
+                      "frameMs":  500,
+                      "targetHeight":  135
+                  },
+                  {
+                      "id":  "is_mic_offer",
+                      "style":  "full",
+                      "moods":  [
+                                    "needs_input"
+                                ],
+                      "emotions":  [
+                                       "pleading"
+                                   ],
+                      "type":  "frames",
+                      "files":  [
+                                    "is_mic_offer.png"
+                                ],
+                      "frameMs":  500,
+                      "targetHeight":  135
+                  },
+                  {
+                      "id":  "is_mic_fan",
+                      "style":  "full",
+                      "moods":  [
+                                    "ready"
+                                ],
+                      "emotions":  [
+                                       "celebrate"
+                                   ],
+                      "type":  "frames",
+                      "files":  [
+                                    "is_mic_fan.png"
+                                ],
+                      "frameMs":  500,
+                      "targetHeight":  135
+                  },
+                  {
+                      "id":  "is_mic_whirl",
+                      "style":  "full",
+                      "moods":  [
+                                    "ready",
+                                    "working"
+                                ],
+                      "emotions":  [
+                                       "celebrate",
+                                       "thinking"
+                                   ],
+                      "type":  "frames",
+                      "files":  [
+                                    "is_mic_whirl_0.png",
+                                    "is_mic_whirl_1.png"
+                                ],
+                      "frameMs":  320,
+                      "targetHeight":  135
+                  },
+                  {
+                      "id":  "is_mic_drop",
+                      "style":  "full",
+                      "moods":  [
+                                    "ready",
+                                    "idle"
+                                ],
+                      "emotions":  [
+                                       "celebrate"
+                                   ],
+                      "type":  "frames",
+                      "files":  [
+                                    "is_mic_drop_0.png",
+                                    "is_mic_drop_1.png",
+                                    "is_mic_drop_2.png"
+                                ],
+                      "frameMs":  300,
+                      "targetHeight":  135
+                  },
+                  {
+                      "id":  "is_finger_wink",
+                      "style":  "full",
+                      "moods":  [
+                                    "ready",
+                                    "idle"
+                                ],
+                      "emotions":  [
+                                       "celebrate",
+                                       "curious"
+                                   ],
+                      "type":  "frames",
+                      "files":  [
+                                    "is_finger_wink.png"
+                                ],
+                      "frameMs":  500,
+                      "targetHeight":  115
+                  },
+                  {
+                      "id":  "is_axe_shoulder",
+                      "style":  "full",
+                      "moods":  [
+                                    "working"
+                                ],
+                      "emotions":  [
+                                       "coding"
+                                   ],
+                      "type":  "frames",
+                      "files":  [
+                                    "is_axe_shoulder.png"
+                                ],
+                      "frameMs":  500,
+                      "targetHeight":  135
+                  },
+                  {
+                      "id":  "is_axe_dash",
+                      "style":  "full",
+                      "moods":  [
+                                    "working",
+                                    "walk"
+                                ],
+                      "emotions":  [
+                                       "action",
+                                       "coding"
+                                   ],
+                      "type":  "frames",
+                      "files":  [
+                                    "is_axe_dash.png"
+                                ],
+                      "frameMs":  500,
+                      "targetHeight":  110
+                  },
+                  {
+                      "id":  "is_axe_cleave",
+                      "style":  "full",
+                      "moods":  [
+                                    "working"
+                                ],
+                      "emotions":  [
+                                       "action"
+                                   ],
+                      "type":  "frames",
+                      "files":  [
+                                    "is_axe_cleave.png"
+                                ],
+                      "frameMs":  500,
+                      "targetHeight":  130
+                  },
+                  {
+                      "id":  "is_axe_air",
+                      "style":  "full",
+                      "moods":  [
+                                    "ready",
+                                    "working"
+                                ],
+                      "emotions":  [
+                                       "celebrate",
+                                       "action"
+                                   ],
+                      "type":  "frames",
+                      "files":  [
+                                    "is_axe_air.png"
+                                ],
+                      "frameMs":  500,
+                      "targetHeight":  135
+                  },
+                  {
+                      "id":  "is_axe_combo",
+                      "style":  "full",
+                      "moods":  [
+                                    "working"
+                                ],
+                      "emotions":  [
+                                       "action",
+                                       "coding"
+                                   ],
+                      "type":  "frames",
+                      "files":  [
+                                    "is_axe_combo_0.png",
+                                    "is_axe_combo_1.png",
+                                    "is_axe_combo_2.png"
+                                ],
+                      "frameMs":  260,
+                      "targetHeight":  135
+                  },
+                  {
+                      "id":  "is_axe_spin",
+                      "style":  "full",
+                      "moods":  [
+                                    "working"
+                                ],
+                      "emotions":  [
+                                       "action"
+                                   ],
+                      "type":  "frames",
+                      "files":  [
+                                    "is_axe_spin.png"
+                                ],
+                      "frameMs":  500,
+                      "targetHeight":  130
+                  },
+                  {
+                      "id":  "is_axe_sweep",
+                      "style":  "full",
+                      "moods":  [
+                                    "working"
+                                ],
+                      "emotions":  [
+                                       "action"
+                                   ],
+                      "type":  "frames",
+                      "files":  [
+                                    "is_axe_sweep.png"
+                                ],
+                      "frameMs":  500,
+                      "targetHeight":  105
+                  },
+                  {
+                      "id":  "is_axe_up",
+                      "style":  "full",
+                      "moods":  [
+                                    "working"
+                                ],
+                      "emotions":  [
+                                       "action"
+                                   ],
+                      "type":  "frames",
+                      "files":  [
+                                    "is_axe_up.png"
+                                ],
+                      "frameMs":  500,
+                      "targetHeight":  140
+                  },
+                  {
+                      "id":  "is_dagger_kneel",
+                      "style":  "full",
+                      "moods":  [
+                                    "working",
+                                    "idle"
+                                ],
+                      "emotions":  [
+                                       "coding",
+                                       "curious"
+                                   ],
+                      "type":  "frames",
+                      "files":  [
+                                    "is_dagger_kneel.png"
+                                ],
+                      "frameMs":  500,
+                      "targetHeight":  110
+                  },
+                  {
+                      "id":  "is_comet_kick",
+                      "style":  "full",
+                      "moods":  [
+                                    "working",
+                                    "walk"
+                                ],
+                      "emotions":  [
+                                       "action"
+                                   ],
+                      "type":  "frames",
+                      "files":  [
+                                    "is_comet_kick_0.png",
+                                    "is_comet_kick_1.png"
+                                ],
+                      "frameMs":  280,
+                      "targetHeight":  130
+                  },
+                  {
+                      "id":  "is_jump_kick",
+                      "style":  "full",
+                      "moods":  [
+                                    "working",
+                                    "walk"
+                                ],
+                      "emotions":  [
+                                       "action"
+                                   ],
+                      "type":  "frames",
+                      "files":  [
+                                    "is_jump_kick.png"
+                                ],
+                      "frameMs":  500,
+                      "targetHeight":  125
+                  },
+                  {
+                      "id":  "is_star_kick",
+                      "style":  "full",
+                      "moods":  [
+                                    "working",
+                                    "ready"
+                                ],
+                      "emotions":  [
+                                       "action",
+                                       "celebrate"
+                                   ],
+                      "type":  "frames",
+                      "files":  [
+                                    "is_star_kick.png"
+                                ],
+                      "frameMs":  500,
+                      "targetHeight":  125
+                  },
+                  {
+                      "id":  "is_lounge",
+                      "style":  "full",
+                      "moods":  [
+                                    "sleeping",
+                                    "background"
+                                ],
+                      "emotions":  [
+                                       "sleepy",
+                                       "calm"
+                                   ],
+                      "type":  "frames",
+                      "files":  [
+                                    "is_lounge.png"
+                                ],
+                      "frameMs":  500,
+                      "targetHeight":  70
+                  },
+                  {
+                      "id":  "is_backdash",
+                      "style":  "full",
+                      "moods":  [
+                                    "blocked"
+                                ],
+                      "emotions":  [
+                                       "shocked"
+                                   ],
+                      "type":  "frames",
+                      "files":  [
+                                    "is_backdash.png"
+                                ],
+                      "frameMs":  500,
+                      "targetHeight":  115
+                  },
+                  {
+                      "id":  "chibi_default_idle",
+                      "style":  "chibi",
+                      "moods":  [
+                                    "idle",
+                                    "background",
+                                    "needs_input"
+                                ],
+                      "emotions":  [
+                                       "curious",
+                                       "calm"
+                                   ],
+                      "type":  "gif",
+                      "files":  [
+                                    "chibi_default_idle.gif"
+                                ],
+                      "frameMs":  180,
+                      "targetHeight":  86
+                  },
+                  {
+                      "id":  "chibi_default_run",
+                      "style":  "chibi",
+                      "moods":  [
+                                    "walk",
+                                    "working",
+                                    "ready"
+                                ],
+                      "emotions":  [
+                                       "coding",
+                                       "action",
+                                       "celebrate"
+                                   ],
+                      "type":  "gif",
+                      "files":  [
+                                    "chibi_default_run.gif"
+                                ],
+                      "frameMs":  120,
+                      "targetHeight":  86
+                  },
+                  {
+                      "id":  "chibi_o1_idle",
+                      "style":  "chibi",
+                      "moods":  [
+                                    "idle",
+                                    "background"
+                                ],
+                      "emotions":  [
+                                       "reading",
+                                       "thinking",
+                                       "calm"
+                                   ],
+                      "type":  "gif",
+                      "files":  [
+                                    "chibi_o1_idle.gif"
+                                ],
+                      "frameMs":  180,
+                      "targetHeight":  84
+                  },
+                  {
+                      "id":  "chibi_o1_run",
+                      "style":  "chibi",
+                      "moods":  [
+                                    "walk",
+                                    "working",
+                                    "ready"
+                                ],
+                      "emotions":  [
+                                       "action",
+                                       "coding"
+                                   ],
+                      "type":  "gif",
+                      "files":  [
+                                    "chibi_o1_run.gif"
+                                ],
+                      "frameMs":  120,
+                      "targetHeight":  84
+                  },
+                  {
+                      "id":  "chibi_o2_idle",
+                      "style":  "chibi",
+                      "moods":  [
+                                    "idle",
+                                    "sleeping",
+                                    "background"
+                                ],
+                      "emotions":  [
+                                       "thinking",
+                                       "sleepy"
+                                   ],
+                      "type":  "gif",
+                      "files":  [
+                                    "chibi_o2_idle.gif"
+                                ],
+                      "frameMs":  180,
+                      "targetHeight":  82
+                  },
+                  {
+                      "id":  "chibi_o2_run",
+                      "style":  "chibi",
+                      "moods":  [
+                                    "walk",
+                                    "working"
+                                ],
+                      "emotions":  [
+                                       "coding",
+                                       "action"
+                                   ],
+                      "type":  "gif",
+                      "files":  [
+                                    "chibi_o2_run.gif"
+                                ],
+                      "frameMs":  120,
+                      "targetHeight":  82
+                  },
+                  {
+                      "id":  "chibi_plush",
+                      "style":  "chibi",
+                      "moods":  [
+                                    "sleeping",
+                                    "background",
+                                    "blocked"
+                                ],
+                      "emotions":  [
+                                       "sleepy",
+                                       "shocked",
+                                       "calm"
+                                   ],
+                      "type":  "frames",
+                      "files":  [
+                                    "chibi_plush.png"
+                                ],
+                      "frameMs":  500,
+                      "targetHeight":  68
+                  },
+                  {
+                      "id":  "chibi_dance",
+                      "style":  "chibi",
+                      "moods":  [
+                                    "ready",
+                                    "working"
+                                ],
+                      "emotions":  [
+                                       "celebrate",
+                                       "coding"
+                                   ],
+                      "type":  "gif",
+                      "files":  [
+                                    "chibi_dance.gif"
+                                ],
+                      "frameMs":  90,
+                      "targetHeight":  84
+                  },
+                  {
+                      "id":  "chibi_pls",
+                      "style":  "chibi",
+                      "moods":  [
+                                    "needs_input",
+                                    "blocked"
+                                ],
+                      "emotions":  [
+                                       "pleading",
+                                       "shocked"
+                                   ],
+                      "type":  "gif",
+                      "files":  [
+                                    "chibi_pls.gif"
+                                ],
+                      "frameMs":  90,
+                      "targetHeight":  84
+                  },
+                  {
+                      "id":  "chibi_bounce",
+                      "style":  "chibi",
+                      "moods":  [
+                                    "idle",
+                                    "ready"
+                                ],
+                      "emotions":  [
+                                       "curious",
+                                       "celebrate"
+                                   ],
+                      "type":  "gif",
+                      "files":  [
+                                    "chibi_bounce.gif"
+                                ],
+                      "frameMs":  90,
+                      "targetHeight":  84
+                  },
+                  {
+                      "id":  "chibi_chop",
+                      "style":  "chibi",
+                      "moods":  [
+                                    "working",
+                                    "ready"
+                                ],
+                      "emotions":  [
+                                       "coding",
+                                       "action"
+                                   ],
+                      "type":  "gif",
+                      "files":  [
+                                    "chibi_chop.gif"
+                                ],
+                      "frameMs":  90,
+                      "targetHeight":  84
+                  },
+                  {
+                      "id":  "chibi_jam",
+                      "style":  "chibi",
+                      "moods":  [
+                                    "working",
+                                    "background",
+                                    "idle"
+                                ],
+                      "emotions":  [
+                                       "coding",
+                                       "thinking"
+                                   ],
+                      "type":  "gif",
+                      "files":  [
+                                    "chibi_jam.gif"
+                                ],
+                      "frameMs":  90,
+                      "targetHeight":  84
+                  },
+                  {
+                      "id":  "chibi_vibe",
+                      "style":  "chibi",
+                      "moods":  [
+                                    "idle",
+                                    "background",
+                                    "working"
+                                ],
+                      "emotions":  [
+                                       "reading",
+                                       "thinking",
+                                       "calm"
+                                   ],
+                      "type":  "gif",
+                      "files":  [
+                                    "chibi_vibe.gif"
+                                ],
+                      "frameMs":  90,
+                      "targetHeight":  84
+                  },
+                  {
+                      "id":  "chibi_yay",
+                      "style":  "chibi",
+                      "moods":  [
+                                    "ready"
+                                ],
+                      "emotions":  [
+                                       "celebrate"
+                                   ],
+                      "type":  "gif",
+                      "files":  [
+                                    "chibi_yay.gif"
+                                ],
+                      "frameMs":  90,
+                      "targetHeight":  84
+                  },
+                  {
+                      "id":  "chibi_pat",
+                      "style":  "chibi",
+                      "moods":  [
+                                    "idle",
+                                    "sleeping",
+                                    "background"
+                                ],
+                      "emotions":  [
+                                       "sleepy",
+                                       "calm"
+                                   ],
+                      "type":  "gif",
+                      "files":  [
+                                    "chibi_pat.gif"
+                                ],
+                      "frameMs":  90,
+                      "targetHeight":  82
+                  }
+              ]
+}
