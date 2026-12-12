@@ -2,6 +2,8 @@
 
 An offline-first Windows desktop companion for Google Antigravity featuring Hoshimachi Suisei pixel animations. It sits on your desktop without stealing window focus, reads Antigravity agent lifecycle hooks over localhost loopback, and switches between 37 full-body and chibi animations based on what the agent is doing.
 
+![Suisei Antigravity Pet Showcase](docs/images/showcase.png)
+
 ## Features
 
 * **Live context and emotion bubbles.** `scripts/hook-bridge.mjs` inspects Antigravity `SessionStart`, `PreInvocation`, `PreToolUse`, `PostToolUse`, and `Stop` events to distinguish reading, searching, planning, coding, running builds or tests, errors, background agents, and user prompts.
